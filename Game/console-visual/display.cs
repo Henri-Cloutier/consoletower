@@ -22,6 +22,7 @@ class Display
     {
         colors.Add("default",(ConsoleColor.Black,ConsoleColor.White));
         colors.Add("wall",(ConsoleColor.White,ConsoleColor.Black));
+        colors.Add("player", (ConsoleColor.Black, ConsoleColor.Green));
     }
     public void initUI()
     {
