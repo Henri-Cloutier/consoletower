@@ -8,7 +8,7 @@
             "name": "Run game",
             "type": "node-terminal",
             "request": "launch",
-            "command": "konsole --hold -e dotnet run",
+            "command": "kitty dotnet run",
             "cwd": "${workspaceFolder}"
         },
         {
